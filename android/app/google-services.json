@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "860045738407",
+    "project_id": "ripa-firebase",
+    "storage_bucket": "ripa-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860045738407:android:ca6a142a5332205430f682",
+        "android_client_info": {
+          "package_name": "com.example.tugas9_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpc8QHXBOtKDBUJmuINDlphEJD8W6oXAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
